@@ -1,4 +1,4 @@
-# remarkable-curriculum
+# syllabus
 
 Learn a technical topic on paper. A research agent finds the material, Claude turns it into a phased curriculum, and your reMarkable becomes the place you do the work: a planner with each day's tasks printed on it, and every reading waiting as a document beside it.
 
@@ -46,8 +46,8 @@ Stage 4 repeats at the start of each phase. Planning one phase at a time keeps t
 ## Setup
 
 ```sh
-git clone https://github.com/virenkhandal/remarkable-curriculum
-cd remarkable-curriculum
+git clone https://github.com/virenkhandal/syllabus
+cd syllabus
 rmapi ls        # first run asks for a one-time code from my.remarkable.com/device/browser/connect
 ```
 
