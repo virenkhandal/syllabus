@@ -1,0 +1,67 @@
+{
+  "settings": {
+    "device": "paper-pro",
+    "start": "2027-01",
+    "months": 4,
+    "week_start": "sun"
+  },
+  "categories": {
+    "work": {"label": "Work", "color": "#C4161C"},
+    "personal": {"label": "Personal", "color": "#1C4FBF"}
+  },
+  "phases": [
+    {"n": 1, "title": "Batch and storage", "start": "2027-01-02", "end": "2027-01-29"},
+    {"n": 2, "title": "Consensus", "start": "2027-01-30", "end": "2027-02-26"}
+  ],
+  "days": {
+    "2027-01-02": {
+      "note": "Kickoff · 3–5 hours",
+      "tasks": [
+        {
+          "text": "Read the MapReduce paper; note every place a worker or the master can fail and what happens.",
+          "cat": "personal",
+          "tag": "1.1",
+          "ref": ["1.1 MapReduce paper"]
+        },
+        {
+          "text": "Sketch the single-machine MapReduce: the map and reduce interfaces and how work is handed to processes.",
+          "cat": "personal",
+          "tag": "1.1",
+          "ref": ["1.1 Note - Single-machine MapReduce"]
+        }
+      ]
+    },
+    "2027-01-03": {
+      "note": "3–5 hours",
+      "tasks": [
+        {
+          "text": "Build word count on the single-machine MapReduce with three worker processes.",
+          "cat": "personal",
+          "tag": "1.1"
+        },
+        {
+          "text": "Read Notes on Distributed Systems for Young Bloods.",
+          "cat": "personal",
+          "tag": "1.1",
+          "ref": ["1.1 Notes on Distributed Systems for Young Bloods"]
+        },
+        {
+          "text": "Find where your team's batch jobs handle a lost worker and compare with the paper.",
+          "cat": "work",
+          "tag": "1.1",
+          "optional": true
+        }
+      ]
+    },
+    "2027-01-04": {
+      "note": "45–90 min",
+      "tasks": [
+        {
+          "text": "Kill a worker mid-run and make the job finish with the same output.",
+          "cat": "personal",
+          "tag": "1.1"
+        }
+      ]
+    }
+  }
+}

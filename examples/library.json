@@ -1,0 +1,30 @@
+{
+  "bucket": "bucket",
+  "remote_root": "/Study/Distributed Systems",
+  "phases": {
+    "1": {
+      "folder": "Phase 1",
+      "items": [
+        {
+          "name": "1.1 MapReduce paper",
+          "kind": "pdf",
+          "url": "https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf"
+        },
+        {
+          "name": "1.1 Notes on Distributed Systems for Young Bloods",
+          "kind": "article",
+          "url": "https://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/"
+        },
+        {
+          "name": "1.1 Note - Single-machine MapReduce",
+          "kind": "writeup",
+          "tag": "1.1 · Mini-project note",
+          "title": "Single-machine MapReduce",
+          "build": "A single-machine MapReduce that runs word count across worker processes and survives a killed worker.",
+          "done": "Killing one worker mid-run still gives the same output as a clean run.",
+          "pages": 2
+        }
+      ]
+    }
+  }
+}
